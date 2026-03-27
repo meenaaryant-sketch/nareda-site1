@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nareda Prediction</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+h1 {
+  color: #facc15;
+  font-size: 28px;
+}
+
+p {
+  color: #cbd5f5;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 25px;
+  background: #22c55e;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(34,197,94,0.7);
+}
+
+.card {
+  background: #1e293b;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 12px;
+}
+
+.live-box {
+  background: linear-gradient(135deg,#020617,#1e293b);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🔥 Nareda Prediction 🔥</h1>
+<p>India’s Most Trusted Cricket Prediction</p>
+
+<a href="https://t.me/YOUR_LINK" class="btn">🚀 Join Telegram Now</a>
+
+<div class="card">
+<h3>😡 Problem</h3>
+<p>Random prediction se loss ho raha hai? Har match me paisa dub raha hai?</p>
+</div>
+
+<div class="card">
+<h3>✅ Solution</h3>
+<p>Join Nareda Prediction – 90% Accuracy + Expert Analysis + VIP Matches</p>
+</div>
+
+<div class="card">
+<h3>⚡ Features</h3>
+<p>✔ Safe & Risky Predictions<br>
+✔ Fantasy Team (C/VC)<br>
+✔ Live Match Tips<br>
+✔ High Accuracy</p>
+</div>
+
+<!-- 🔥 LIVE ACTIVITY -->
+<div class="live-box">
+<h3 style="color:#facc15;">🔥 Live Activity</h3>
+<div id="liveActivity">🟢 Rahul from Delhi just joined VIP</div>
+</div>
+
+<a href="https://t.me/YOUR_LINK" class="btn">💰 Join & Start Earning</a>
+
+<div class="card">
+<h3>⏳ Limited Offer</h3>
+<p>Next match prediction coming soon… Join before it’s too late!</p>
+</div>
+
+</div>
+
+<script>
+const names = ["Rahul","Aman","Rohit","Vikas","Arjun","Karan","Deepak"];
+const cities = ["Delhi","Mumbai","Jaipur","Surat","Lucknow","Pune"];
+const earnings = ["₹5,200","₹12,500","₹8,700","₹15,000"];
+
+function updateActivity() {
+  let n = names[Math.floor(Math.random()*names.length)];
+  let c = cities[Math.floor(Math.random()*cities.length)];
+  let e = earnings[Math.floor(Math.random()*earnings.length)];
+
+  let msgs = [
+    `🟢 ${n} from ${c} just joined VIP`,
+    `💰 ${n} earned ${e} today`,
+    `🔥 ${n} upgraded to Premium`,
+    `🚀 ${n} placed winning entry`
+  ];
+
+  document.getElementById("liveActivity").innerHTML =
+    msgs[Math.floor(Math.random()*msgs.length)];
+}
+
+setInterval(updateActivity, 3000);
+</script>
+
+</body>
+</html>
